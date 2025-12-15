@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Itumeleng & Kgothatso — Engagement Day</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    .engagement-container {
+      padding: 70px 0;
+      text-align: center;
+    }
+
+    .engagement-container .title {
+      margin-bottom: 24px;
+    }
+
+    /* Video styling */
+    .video-wrapper {
+      max-width: 760px;
+      margin: 0 auto;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+    }
+
+    .video-wrapper video {
+      width: 100%;
+      display: block;
+      border-radius: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .engagement-container {
+        padding: 40px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <div class="brand">
+      <div class="badge">IK</div>
+      <div class="brand-text">
+        <h1>Itumeleng & Kgothatso</h1>
+        <p class="sub">Engagement Day</p>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="details.html">Details</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container engagement-container">
+  <h2 class="title">Our Engagement Day</h2>
+
+  <div class="video-wrapper">
+    <video
+      id="engagementVideo"
+      autoplay
+      muted
+      playsinline
+      controls
+      preload="auto">
+      <source src="letlotlo.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>Lobola Luncheon</h4>
+        </div>
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>For website inquiries:</p>
+            <a href="mailto:itumelengsekati@primecor.co.za">itumelengsekati@primecor.co.za</a>
+        </div>
+        <div class="footer-section">
+            <h4>Created By</h4>
+            <p>PrimeCore Digital</p>
+            <p>Professional Web Solutions</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Lobola Luncheon. Created with ❤️ by <a href="mailto:itumelengsekati@primecor.co.za">PrimeCore Digital</a></p>
+    </div>
+</footer>
+
+<script>
+  // Unmute shortly after autoplay starts
+  const video = document.getElementById('engagementVideo');
+
+  video.addEventListener('playing', () => {
+    setTimeout(() => {
+      video.muted = false;
+    }, 1000);
+  });
+</script>
+
+</body>
+</html>
